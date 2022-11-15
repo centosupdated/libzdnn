@@ -76,6 +76,6 @@ ln -s -r $RPM_BUILD_ROOT%{_libdir}/libzdnn.so.%{version} $RPM_BUILD_ROOT%{_libdi
 %{_libdir}/libzdnn.a
 
 %changelog
-* Mon Jun 27 2022 Jakub <jcajka@redhat.com> - 0.4.0-1
+* Fri Mar 25 2022 Jakub <jcajka@redhat.com> - 0.4.0-1
 - Initial package import
-- Resolves: RHBZ#2100479
+- Resolves: RHBZ#2070957
