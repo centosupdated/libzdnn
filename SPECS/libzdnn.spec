@@ -1,6 +1,6 @@
 Name:		libzdnn
 Version:	0.4.0
-Release:	3%{?dist}
+Release:	4%{?dist}
 Summary:	Driver library for the IBM Z Neural Network Processing Assist Facility
 
 License:	ASL 2.0
@@ -76,6 +76,10 @@ ln -s -r $RPM_BUILD_ROOT%{_libdir}/libzdnn.so.%{version} $RPM_BUILD_ROOT%{_libdi
 %{_libdir}/libzdnn.a
 
 %changelog
+* Tue Dec 20 2022 Jakub Čajka <jcajka@redhat.com> - 0.4.0-4
+- Release bump
+- Resolves: BZ#2084475
+
 * Wed Mar 23 2022 Jakub Čajka <jcajka@redhat.com> - 0.4.0-3
 - Sync with upstream
 
